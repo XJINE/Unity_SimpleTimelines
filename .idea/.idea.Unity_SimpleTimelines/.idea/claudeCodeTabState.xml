@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="C:\Data\Unity\Unity_SimpleTimelines" />
+              <option name="provider" value="claude" />
+              <option name="sessionId" value="bef5b554-be7b-46a0-ad5c-47ca5fbef240" />
+              <option name="cwd" value="C:\Data\Unity\Unity_SimpleTimelines" />
+              <option name="model" value="claude-fable-5-2[1m]" />
+              <option name="permissionMode" value="bypassPermissions" />
+              <option name="claudeSupplierId" value="__cli_login__" />
+              <option name="codexSupplierId" value="__session_supplier_unavailable__" />
+              <option name="ompApprovalMode" value="" />
+              <option name="reviewTargetId" value="af273947-fac1-4eca-81bf-aca78819f69c" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

@@ -1,0 +1,21 @@
+{
+    "name"       : "com.xjine.simple_timelines",
+    "displayName": "Simple Timelines",
+    "version"    : "1.0.0",
+    "unity"      : "6000.3",
+    "description": "Simple component based timelines with curve tracks, events and parameter faders.",
+    "author"     :
+    {
+        "name": "XJINE",
+        "url" : "https://github.com/XJINE"
+    },
+    "keywords":
+    [
+        "timeline",
+        "tween",
+        "animation"
+    ],
+    "dependencies":
+    {
+    }
+}
