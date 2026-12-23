@@ -35,7 +35,7 @@ public class Timeline : MonoBehaviour
         public UnityEvent reached;
     }
 
-    [field: SerializeField] public float       Duration { get; private set; } = 10f;
+    [field: SerializeField] public float       Duration { get; private set; } = 60f;
     [field: SerializeField] public Track[]     Tracks   { get; private set; } = Array.Empty<Track>();
     [field: SerializeField] public TimeEvent[] Events   { get; private set; } = Array.Empty<TimeEvent>();
 

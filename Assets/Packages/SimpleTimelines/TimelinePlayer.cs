@@ -5,6 +5,7 @@ public class TimelinePlayer : MonoBehaviour
 {
     [SerializeField] private Timeline timeline;
     [SerializeField] private bool     playOnEnable = true;
+    [SerializeField] private bool     loop;
 
     public bool IsPlaying { get; private set; }
 
@@ -34,12 +35,23 @@ public class TimelinePlayer : MonoBehaviour
             return;
         }
 
-        timeline.Advance(timeline.Seconds + Time.deltaTime);
+        var seconds = timeline.Seconds + Time.deltaTime;
 
-        if (timeline.IsFinished)
+        timeline.Advance(seconds);
+
+        if (!timeline.IsFinished)
         {
-            IsPlaying = false;
+            return;
         }
+
+        if (loop && 0f < timeline.Duration)
+        {
+            timeline.Seek(0);
+            timeline.Advance((seconds - timeline.Duration) % timeline.Duration);
+            return;
+        }
+
+        IsPlaying = false;
     }
 
     [ContextMenu(nameof(Play))]
